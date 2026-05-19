@@ -1,0 +1,331 @@
+@font-face{
+    font-family: "Gputeks";
+    src: url("font/Gputeks-Regular.woff"), url("font/Gputeks-Regular.woff2");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Gputeks";
+}
+html{
+    font-size: 30px;
+}
+
+h1{
+    font-size: 6rem;
+}
+h2{
+    font-size: 2rem;
+}
+p{
+    font-size: 1rem;
+}
+.nav{
+    display: flex;
+    background-color: #3E4761;
+    position: fixed;
+    right: 0;
+    height: calc(100vh - 162px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.nav-right{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* scale: 0; */
+    width: 0;
+    transition: 0.5s;
+}
+nav:hover .nav-right{
+    width: 300px;
+}
+.nav-right a{
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-bottom: 82px;                                                   
+}
+.nav-left{
+    padding: 50px 33px;
+}
+.nav-left p{
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    margin: 170px auto;
+    font-size: 0.5rem;
+    color: #FFFFFF;
+    
+}
+.header{
+    height: 100vh;
+    width: 100%;
+    background-color: #222735;
+    position: relative;
+    overflow: hidden;
+}
+.header-bg{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: url("img/header-planet.svg") right bottom/50% no-repeat;
+}
+.bg-rocket{
+    position: absolute;
+    left: 600px;
+    top: 250px;
+    animation: rocket 10s 1 forwards;
+}
+@keyframes rocket{
+    0%{
+        bottom: -350px;
+        top: auto;
+        rotate: 90deg;
+        left: -100px;
+    }
+    35%{
+        bottom: 500px;
+        top: auto;
+        rotate: 45deg;
+        left: 700px;
+    }
+    55%{
+        rotate: 0;
+    }
+    100%{
+        bottom: 200px;
+        top: auto;
+        rotate: 0;
+        left: 900px;
+    }
+}
+
+.header-content{
+    position: absolute;
+    height: 100%;
+    padding-left: 75px;
+    display: flex;
+    color: #FFFFFF;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.header-content p{
+    width: 400px;
+    background-color: #39435E;
+    text-align: center;
+    padding: 37px 0;
+}
+.planet{
+    background: linear-gradient(0deg, #2b344b 0%, #212633 100%);
+    height: 100vh;
+    display: flex;
+}
+.planet-left{
+    position: relative;
+    width: 50%;
+    padding: 108px 0 101px 74px;
+}
+.planet-right{
+    width: 50%;
+    color: #FFFFFF;
+    padding: 217px 100px 0 0;
+}
+.planet-right h2{
+    margin-bottom: 72px;
+}
+.two-planets{
+    height: 90%;
+    position: relative;
+    z-index: 10;
+}
+.planet-alien{
+    background: url("img/section-2-alien.svg") no-repeat;
+    width: 155px;
+    height: 197px;
+    position: absolute;
+    top: 300px;
+    left: 200px;
+    animation: alien 4s infinite alternate linear;
+}
+
+@keyframes alien{
+    0%{
+        top: 300px;
+    }
+    100%{
+        top: 500px;
+    }
+}
+
+.planet-alien-eye{
+    position: absolute;
+    top: 69px;
+    left: 68px;
+    animation: alien-eye 3s infinite;
+}
+
+@keyframes alien-eye{
+    0%{
+        left: 80px;
+    }
+    50%{
+        left: 55px;
+    }
+    100%{
+        left: 80px;
+    }
+   
+}
+
+/* explore */
+.explore{
+    height: 100vh;
+    width: 100%;
+    background: url("img/section-3-bg.svg") bottom/contain no-repeat, linear-gradient(359deg, #242a3a 0%, #2a3348 100%);
+    overflow: hidden;
+}
+.explore-top, .explore-bottom{
+    height: 50%;
+    width: 100%;
+    overflow: hidden;
+}
+.explore-top{
+    color: #FFFFFF;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 77px;
+}
+.explore-top h2{
+    width: 100%;
+}
+.explore-text{
+    width: 40%;
+    padding-right: 150px;
+}
+.rover-container{
+    display: flex;
+    width: 49%;
+    
+}
+.rover-card{
+    padding-right: 110px;
+    
+}
+.rover-card p{
+    font-size: 0.5rem;
+}
+.explore-alien, .explore-rover{
+    height: 400px;
+    position: absolute;
+}
+.explore-alien{
+    animation: explore-alien 5s infinite;
+}
+@keyframes explore-alien{
+    0%{
+        left: -400px;
+    }
+    70%{
+        left: 400px;
+    }
+    100%{
+        left: 1800px;
+        
+    }
+}
+
+/* спутники марса */
+.satellites{
+    height: 100vh;
+    background-color: #FFB762;
+}
+.satellites h2{
+    text-align: center;
+    padding: 70px 0 70px;
+}
+.satellites-orbit{
+    height: 617px;
+    width: 617px;
+    border: 5px solid rgb(255, 255, 255);
+    border-radius: 360px;
+    margin: auto; 
+    position: relative; 
+    letter-spacing: 52%;
+}
+
+.satellites-phobos{
+    position: absolute;
+    top: 343px;
+    left: -70px;
+    text-align: center;
+}
+.satellites-deimos{
+    position: absolute;
+    top: 550px;
+    left: 70px;
+    text-align: center;
+}
+
+.mars{
+    position: absolute;
+    top: 107px;
+    left: 99px;
+}
+
+/* Возможно, однажды  */
+.sign-up{
+    height: 100vh;
+    width: 100%;
+    background-color: #293246;
+    position: relative;
+}
+.sign-up-bg-bottom{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url("img/section-5-bg-bottom-earth.svg") bottom no-repeat;
+}
+.sign-up-bg-rocket{
+    position: absolute;
+    left: 1323px;
+    bottom: 415px;
+}
+.sign-up-bg-top{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url("img/section-5-bg-top.svg") top no-repeat;
+}
+.sign-up-content{
+    position: relative;
+    height: 100%;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    padding-left: 75px;
+    
+}
+.sign-up-content h2{
+    width: 1250px;
+    margin-top: 370px;
+    
+}
+.sign-up-content p{
+    width: 900px;
+    background-color: #394C76;
+    text-align: center;
+    padding: 56px 0;
+    margin: auto;
+    margin-bottom: 85px;
+    
+}
+footer{
+    height: 370px;
+    width: 100%;
+    background-color: #FFB876;
+    text-align: center;
+    padding-top: 160px;
+}
+
